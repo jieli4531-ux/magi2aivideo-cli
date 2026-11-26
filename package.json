@@ -1,0 +1,40 @@
+{
+  "name": "magi2aivideo",
+  "version": "1.0.0",
+  "description": "Official CLI for MAGI-2 AI Video (magi2aivideo.net): generate 1080p MAGI-2 videos with native audio from your terminal, plus MCP setup for Claude, Cursor and other AI agents.",
+  "type": "module",
+  "bin": {
+    "magi2aivideo": "bin/magi2.mjs",
+    "magi2": "bin/magi2.mjs"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "magi-2",
+    "magi2",
+    "magi2aivideo",
+    "magi-2-api",
+    "ai-video",
+    "text-to-video",
+    "image-to-video",
+    "video-generation",
+    "mcp",
+    "cli"
+  ],
+  "homepage": "https://magi2aivideo.net/magi-2-api",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jieli4531-ux/magi2aivideo-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jieli4531-ux/magi2aivideo-cli/issues"
+  },
+  "author": "MAGI-2 AI Video (https://magi2aivideo.net)"
+}
